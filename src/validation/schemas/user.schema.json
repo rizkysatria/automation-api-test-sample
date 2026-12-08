@@ -1,0 +1,20 @@
+{
+  "$id": "user.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "User",
+  "description": "User entity observed from GET /users and GET /users/{id}",
+  "type": "object",
+  "required": ["id", "firstName", "lastName", "username", "email", "role", "status", "createdAt"],
+  "properties": {
+    "id": { "type": "integer" },
+    "firstName": { "type": "string" },
+    "lastName": { "type": "string" },
+    "username": { "type": "string" },
+    "email": { "type": "string", "format": "email" },
+    "role": { "type": "string" },
+    "status": { "type": "string" },
+    "avatar": { "type": "string" },
+    "createdAt": { "type": "string", "format": "date-time" }
+  },
+  "additionalProperties": true
+}

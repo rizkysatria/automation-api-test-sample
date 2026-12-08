@@ -1,0 +1,8 @@
+{
+  "$id": "generic-object.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Generic Object (unresolved)",
+  "description": "Placeholder schema for OpenAPI endpoints whose schema is declared only as `type: object` (unresolved). Accepts any JSON object.",
+  "type": "object",
+  "additionalProperties": true
+}

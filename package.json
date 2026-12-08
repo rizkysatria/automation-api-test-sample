@@ -1,0 +1,35 @@
+{
+  "name": "automation-api-test-sample",
+  "version": "1.0.0",
+  "description": "Reusable TypeScript API automation framework using Playwright Test, APIRequestContext, AJV + JSON Schema, HTML and JSON reporting.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:pilot": "playwright test tests/pilot",
+    "test:domains": "playwright test tests/domains",
+    "test:contract": "playwright test tests/contract",
+    "test:negative": "playwright test tests/negative",
+    "test:file": "playwright test tests/file",
+    "test:resilience": "playwright test tests/resilience",
+    "test:all": "playwright test --workers=2",
+    "test:ci": "playwright test --workers=2 --reporter=html,json",
+    "lint": "tsc --noEmit",
+    "postinstall": "playwright install --with-deps chromium 2>/dev/null || true",
+    "report:open": "playwright show report",
+    "report:merge": "npx playwright merge-reports --reporter html,json"
+  },
+  "dependencies": {
+    "ajv": "^8.12.0",
+    "ajv-formats": "^2.1.1",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.48.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

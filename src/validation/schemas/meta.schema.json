@@ -1,0 +1,14 @@
+{
+  "$id": "meta.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Response Meta",
+  "type": "object",
+  "required": ["requestId", "responseTimeMs", "timestamp", "apiVersion"],
+  "properties": {
+    "requestId": { "type": "string" },
+    "responseTimeMs": { "type": "number" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "apiVersion": { "type": "string" }
+  },
+  "additionalProperties": true
+}

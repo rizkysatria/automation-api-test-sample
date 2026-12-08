@@ -1,0 +1,34 @@
+{
+  "$id": "envelope.schema.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Standard API Envelope",
+  "description": "Standard response envelope used by QA Automation Labs API: { data, pagination?, meta }",
+  "type": "object",
+  "required": ["data", "meta"],
+  "properties": {
+    "data": {},
+    "pagination": {
+      "type": "object",
+      "properties": {
+        "page": { "type": "integer" },
+        "pageSize": { "type": "integer" },
+        "totalItems": { "type": "integer" },
+        "totalPages": { "type": "integer" },
+        "hasNext": { "type": "boolean" },
+        "hasPrev": { "type": "boolean" }
+      },
+      "required": ["page", "pageSize", "totalItems", "totalPages", "hasNext", "hasPrev"]
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "requestId": { "type": "string" },
+        "responseTimeMs": { "type": "number" },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "apiVersion": { "type": "string" }
+      },
+      "required": ["requestId", "responseTimeMs", "timestamp", "apiVersion"]
+    }
+  },
+  "additionalProperties": true
+}
